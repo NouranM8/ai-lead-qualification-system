@@ -17,6 +17,18 @@ This project automates customer lead qualification, from collecting project inqu
 - AI-generated explanations and recommended actions
 - Reusable n8n workflow template
 
+## AI Agent Skill
+
+This repository also includes a standalone AI Agent Skill for evaluating customer inquiries using a structured 100-point scoring system.
+
+The skill analyzes customer budgets, project timelines, and project requirements, then classifies leads as HOT, WARM, or COLD.
+
+### Skill Files
+
+- [Skill Instructions](agent-skill/SKILL.md)
+- [Skill Documentation](agent-skill/README.md)
+- [Test Examples](agent-skill/examples.md)
+
 ## Technologies Used
 
 | Technology | Purpose |
