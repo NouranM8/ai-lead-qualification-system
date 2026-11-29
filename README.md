@@ -6,6 +6,8 @@ An intelligent automation system that evaluates, scores, and prioritizes custome
 
 This project automates customer lead qualification, from collecting project inquiries to analyzing requirements, storing results, sending personalized internal notifications, and updating an analytics dashboard.
 
+
+Note: This is a demonstration project.
 ## Key Features
 
 - Automated customer inquiry collection
@@ -49,11 +51,11 @@ flowchart TD
     M[OpenAI Chat Model] -.-> B
     B --> C[Google Sheets Database]
     C --> D[Switch Node]
-    C --> H[Dynamic Dashboard]
     D --> E[HOT Lead Email]
     D --> F[WARM Lead Email]
     D --> G[COLD Lead Email]
 ```
+The analytics dashboard is maintained in Google Sheets and updates based on stored lead records.
 
 ## Lead Scoring System
 
@@ -142,10 +144,11 @@ AI-generated scores are intended to support human review rather than replace bus
 ## Project Status
 
 - AI Agent Skill: Tested with four fictional customer scenarios.
-- n8n Workflow: Reusable workflow template prepared.
-- Deployment: Requires API credentials and service configuration before production use.
+- n8n Workflow: Published on n8n Cloud and tested successfully.
+- Live Demo: Demo form is available through the published n8n workflow.
+- Production Readiness: Demonstration project, not yet validated for real customer production use.
 
-The project has been tested with sample data. No live production deployment is claimed.
+The workflow template requires users to configure their own service credentials when importing it into another n8n workspace.
 
 
 ## Author
