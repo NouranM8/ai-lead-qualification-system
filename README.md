@@ -133,3 +133,28 @@ Functional portfolio prototype with successful demonstration tests.
 ## Author
 
 Developed as an independent AI and workflow automation project.
+## Project Screenshots
+
+### 1. n8n Workflow Architecture
+
+![Workflow](screenshots/workflow.png)
+
+### 2. Dynamic Analytics Dashboard
+
+![Dashboard](screenshots/dashboard.png)
+
+### 3. HOT Lead Notification
+
+![HOT Lead](screenshots/hot-lead.png)
+
+### 4. AI Lead Analysis
+
+![AI Analysis](screenshots/hot-analysis.png)
+
+### 5. WARM Lead Notification
+
+![WARM Lead](screenshots/warm-lead.png)
+
+### 6. COLD Lead Notification
+
+![COLD Lead](screenshots/cold-lead.png)
