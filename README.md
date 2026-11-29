@@ -138,9 +138,15 @@ AI-generated scores are intended to support human review rather than replace bus
 - Structured output validation
 - Error handling and monitoring
 
+
 ## Project Status
 
-Functional portfolio prototype with successful demonstration tests.
+- AI Agent Skill: Tested with four fictional customer scenarios.
+- n8n Workflow: Reusable workflow template prepared.
+- Deployment: Requires API credentials and service configuration before production use.
+
+The project has been tested with sample data. No live production deployment is claimed.
+
 
 ## Author
 
